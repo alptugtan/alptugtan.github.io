@@ -1,0 +1,237 @@
+/* Shared layout for the sub-pages, based on Referans/site.html */
+
+:root {
+  --bg: rgb(64, 64, 65);
+  --surface: #ffffff;
+  --accent: rgb(205, 0, 0);
+  --text: #222;
+  --muted: rgb(64, 64, 65);
+  --radius: 10px;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--accent);
+}
+
+/* ---------- Header ---------- */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  min-height: 200px;
+  padding: 24px 50px;
+  background-color: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.photo {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+.site-name {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.site-name a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+/* ---------- Page body ---------- */
+.body {
+  display: flex;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 0 30px;
+}
+
+/* ---------- Sidebar ---------- */
+.sidebar {
+  width: 260px;
+  flex-shrink: 0;
+}
+
+.sidebar_tab {
+  margin-bottom: 20px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.sidebar_header {
+  display: flex;
+  align-items: center;
+  height: 50px;
+  background-color: var(--accent);
+}
+
+.sidebar_title {
+  margin: 0 0 0 20px;
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+.sidebar_body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 12px;
+  background-color: var(--surface);
+}
+
+.sidebar_subtitle {
+  display: block;
+  padding: 6px 8px;
+  border-radius: 6px;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.sidebar_subtitle:hover {
+  background-color: #f2f2f2;
+}
+
+.sidebar_subtitle.active {
+  color: var(--accent);
+  font-weight: 600;
+  background-color: #fbeaea;
+}
+
+/* ---------- Main content ---------- */
+main {
+  flex: 1;
+  min-width: 0;
+}
+
+.main_body {
+  min-height: 600px;
+  padding: 24px 32px;
+  background-color: var(--surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.main_body h1 {
+  margin-top: 0;
+}
+
+.pdf-frame {
+  width: 100%;
+  height: 80vh;
+  border: none;
+  border-radius: var(--radius);
+}
+
+/* ---------- Code box (with Prism) ---------- */
+/* "pre.code-box" so these win over prism.css's pre[class*="language-"] */
+pre.code-box {
+  margin: 0;
+  position: relative;
+  padding: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #282c34;
+  overflow-x: auto;
+}
+
+.code-box code {
+  font-size: 0.9em;
+  color: #eee;
+}
+
+.code-box .token.keyword {
+  color: #c678dd;
+}
+
+.code-box .token.string {
+  color: #98c379;
+}
+
+.code-box .token.comment {
+  color: #5c6370;
+}
+
+.copy-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  padding: 4px 10px;
+  font-size: 0.75em;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #fff;
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.copy-btn:hover {
+  opacity: 1;
+}
+
+.copy-btn.copied {
+  background-color: #c8f7c5;
+  border-color: #4caf50;
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 760px) {
+  .header {
+    padding: 16px;
+    min-height: 0;
+  }
+
+  .photo {
+    width: 90px;
+    height: 90px;
+  }
+
+  .body {
+    flex-direction: column;
+    padding: 0 16px;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .sidebar_tab {
+    margin-bottom: 12px;
+  }
+
+  .sidebar_header {
+    height: 40px;
+  }
+
+  .sidebar_body {
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 10px;
+  }
+
+  .body {
+    gap: 8px;
+  }
+
+  .main_body {
+    min-height: 0;
+    padding: 20px;
+  }
+}

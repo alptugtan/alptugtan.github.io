@@ -1,135 +1,49 @@
 <!doctype html>
-<html lang="en">
+<html lang="tr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Referans Site</title>
-    <style>
-      body {
-        margin: 0; /* Ensures the header touches the edges */
-        background-color: rgb(64, 64, 65); /* Changed background color */
-      }
-      .background {
-        /* You can leave this class on the body, background color moved to body above */
-      }
-      .header {
-        display: flex;
-        align-items: center;
-        gap: 20px;
-        height: 200px;
-        padding-left: 50px;
-        background-color: white;
-      }
-      .body {
-        margin-top: 20px;
-        margin-left: 30px;
-        margin-right: 30px;
-        display: flex;
-        gap: 30px;
-      }
-      .inside-header {
-        display: inline-block;
-      }
-      .sidebar_subtitle {
-        display: block;
-        text-decoration: none;
-        color: rgb(64, 64, 65); /* Changed from #333 to your requested grey */
-      }
-      .sidebar {
-        width: 300px;
-        flex-shrink: 0;
-      }
-
-      .sidebar_tab {
-        margin-bottom: 20px;
-        border-radius: 10px;
-        overflow: hidden;
-      }
-
-      .sidebar_header {
-        background-color: rgb(205, 0, 0); /* Changed from green to red */
-        height: 50px;
-        display: flex;
-        align-items: center;
-      }
-      .photo {
-        width: 150px;
-        height: 150px;
-        border-radius: 10px;
-      }
-      .sidebar_title {
-        margin-left: 20px;
-        color: white; /* Changed to white for better readability on red */
-      }
-      .sidebar_body {
-        background-color: white;
-        display: flex;
-        flex-direction: column;
-        gap: 10px;
-        padding: 20px;
-      }
-
-      main {
-        flex: 1;
-      }
-      .main_box {
-        display: flex;
-        flex-direction: column;
-        height: 100%;
-      }
-      .main_body {
-        background-color: white;
-        border-radius: 10px;
-        min-height: 600px;
-        padding: 20px;
-      }
-    </style>
+    <title>Alptuğ Tan | Site Şablonu</title>
+    <link rel="icon" type="image/jpeg" href="../images/spiral.jpg" />
+    <link rel="stylesheet" href="../style.css" />
   </head>
 
-  <body class="background">
-    <div class="header">
-      <div class="inside-header">
-        <img src="../images/images1.jpg" alt="kedu" class="photo" />
-      </div>
-      <div class="inside-header">
-        <p>Alptuğ Tan</p>
-      </div>
-    </div>
+  <body>
+    <header class="header">
+      <img src="../images/images1.jpg" alt="kedu" class="photo" />
+      <p class="site-name"><a href="../index.html">Alptuğ Tan</a></p>
+    </header>
 
     <div class="body">
-      <!-- SIDEBAR SECTION -->
       <aside class="sidebar">
         <div class="sidebar_tab">
           <div class="sidebar_header">
-            <h3 class="sidebar_title">Yazılım</h3>
+            <h2 class="sidebar_title">Sayfalar</h2>
           </div>
-          <div class="sidebar_body">
-            <a href="" class="sidebar_subtitle"> Referanslar</a>
-            <a href="" class="sidebar_subtitle"> Kod Kutusu</a>
-            <a href="" class="sidebar_subtitle"> Başka Bi şey</a>
-            <a href="" class="sidebar_subtitle"> Tasarım</a>
-          </div>
+          <nav class="sidebar_body">
+            <a href="../index.html" class="sidebar_subtitle">Ana Sayfa</a>
+            <a href="../proje.html" class="sidebar_subtitle">Projeler</a>
+            <a href="../ders.html" class="sidebar_subtitle">Akademik</a>
+            <a href="../hobi.html" class="sidebar_subtitle">Hobi</a>
+            <a href="../music.html" class="sidebar_subtitle">Müzik</a>
+            <a href="../ivirzivir.html" class="sidebar_subtitle">Ivır Zıvır</a>
+          </nav>
         </div>
-
         <div class="sidebar_tab">
           <div class="sidebar_header">
-            <h3 class="sidebar_title">Donanım</h3>
+            <h2 class="sidebar_title">Referans</h2>
           </div>
-          <div class="sidebar_body">
-            <a href="" class="sidebar_subtitle"> Referanslar</a>
-            <a href="" class="sidebar_subtitle"> Kod Kutusu</a>
-            <a href="" class="sidebar_subtitle"> Başka Bi şey</a>
-          </div>
+          <nav class="sidebar_body">
+            <a href="../Referans/index.html" class="sidebar_subtitle">Referans Tasarımlar</a>
+            <a href="../Referans/standard_code_box.html" class="sidebar_subtitle">Kod Kutusu</a>
+            <a href="../Referans/site.html" class="sidebar_subtitle active" aria-current="page">Site Şablonu</a>
+          </nav>
         </div>
       </aside>
 
-      <!-- MAIN CONTENT SECTION -->
-      <main>
-        <div class="main_box">
-          <div class="main_body">
-            <p>Buraya ana içeriklerinizi yerleştirebilirsiniz.</p>
-          </div>
-        </div>
+      <main class="main_body">
+        <h1>Sayfa Başlığı</h1>
+        <p>Buraya ana içeriklerinizi yerleştirebilirsiniz.</p>
       </main>
     </div>
   </body>
