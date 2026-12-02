@@ -1,107 +1,123 @@
 <!doctype html>
-
-<html lang="en">
+<html lang="tr">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
       content="Bu siteyi yolda öğrendiğim şeyleri insanlarla paylaşmak amacıyla kuruyorum. Benden ve yaptığım şeylerden parçalar paylaşarak güncel tutmaya çalışacağım"
     />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <link rel="icon" type="images/png" href="images/spiral.jpg" />
+    <!-- How the link looks when it is shared (WhatsApp, Twitter, etc.) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://alptugtan.github.io/" />
+    <meta property="og:title" content="Alptuğ Tan" />
+    <meta property="og:description" content="Fizik, hesaplamalı biyofizik ve yolda öğrendiğim her şey." />
+    <meta property="og:image" content="https://alptugtan.github.io/images/avatar.jpg" />
+    <meta property="og:locale" content="tr_TR" />
 
     <title>Alptuğ Tan</title>
-    <!-- Styling is not the job of HTML leave it to CSS-->
-    <style>
-      body {
-      }
-
-      img {
-        width: 240px;
-        height: 180px;
-        border-radius: 20px;
-      }
-
-      p.primary {
-        font-weight: bolder;
-      }
-
-      p.secondary {
-        font-weight: bold;
-      }
-
-      p.tertiary {
-        font-style: normal;
-      }
-
-      em {
-        color: blue;
-      }
-
-      .main {
-        margin-bottom: 30px;
-      }
-
-      .navigasyon {
-        margin-right: 5px;
-        margin-left: 5px;
-      }
-
-      .photo {
-        display: inline-block;
-        width: 250px;
-        height: 200px;
-      }
-
-      .personal-statement {
-        display: inline-block;
-        width: 500px;
-        height: 200px;
-      }
-    </style>
+    <link rel="icon" type="image/jpeg" href="images/spiral.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="site.js" defer></script>
   </head>
 
   <body>
-    <h1>deneme</h1>
-    <!--Use these headers to give the website a hierarchy. Dont use more than one h1 per site. -->
-    <h2>Başlık Atıcı &copy;</h2>
-    <div>
-      <div class="photo">
-        <img src="images/cvfoto.jpg" alt="ben" />
-      </div>
-      <div class="personal-statement">
+    <header class="header">
+      <img src="images/images1.jpg" alt="kedu" class="photo" />
+      <p class="site-name"><a href="index.html">Alptuğ Tan</a></p>
+    </header>
+
+    <main class="home">
+      <section class="card hero" aria-labelledby="hero-title">
+        <div class="hero-photo">
+          <img src="images/avatar.jpg" alt="Alptuğ Tan" class="avatar" width="512" height="512" />
+          <img src="images/images1.jpg" alt="" class="hero-cat" />
+        </div>
+
+        <div class="hero-text">
+          <!-- site.js swaps this for a time-of-day greeting -->
+          <p class="greeting" id="greeting">👋 Merhaba, hoş geldin!</p>
+          <h1 id="hero-title">Selam, ben <span class="nowrap">Alptuğ <span class="wave" aria-hidden="true">👋</span></span></h1>
+          <p class="lead">
+            ODTÜ'de fizik okuyorum ve hesaplamalı biyofizikle uğraşıyorum. Burası da yolda
+            öğrendiklerimi ve kendimden küçük parçaları paylaştığım köşem. Rahatına bak,
+            kahveni al ☕
+          </p>
+          <div class="actions">
+            <a href="proje.html" class="btn btn-primary">Projelerime göz at →</a>
+            <a href="ivirzivir.html" class="btn btn-soft">📄 CV'm</a>
+            <a href="https://github.com/alptugtan" class="btn btn-soft" rel="me">GitHub</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="card about" aria-labelledby="about-title">
+        <h2 id="about-title">Bu site ne?</h2>
         <p>
-          Bu siteyi şu an için (muhtemelen stabil bi gelir sahibi olana dek) bi
-          deneme alanı ve öğrendiğim şeyleri paylaşmak için kullunacağım. Bunun
-          bana da motivasyon sağlayacağını ve ilgilendiğim şeyleri çok daha
-          sistematik bir şekilde öğrenmemi sağlayacağını umuyorum. Aynı zamanda
-          bu yolculuğu olabildiğince kişisel de tutup hem fizik kariyerimdeki
-          gelişmeleri ve ilerlemeleri hem de yapmak istediğim teknik şeylerdeki
-          süreçleri paylaşabilirsem de benden mutlusu olmaz.
-
-          <!-- &nbsp; is short for non braking space -->
+          Bu siteyi şu an için (muhtemelen stabil bi gelir sahibi olana dek) bi deneme alanı
+          ve öğrendiğim şeyleri paylaşmak için kullanacağım. Bunun bana da motivasyon
+          sağlayacağını ve ilgilendiğim şeyleri çok daha sistematik bir şekilde öğrenmemi
+          sağlayacağını umuyorum. Aynı zamanda bu yolculuğu olabildiğince kişisel de tutup hem
+          fizik kariyerimdeki gelişmeleri ve ilerlemeleri hem de yapmak istediğim teknik
+          şeylerdeki süreçleri paylaşabilirsem de benden mutlusu olmaz.
         </p>
-      </div>
-      <div class="photo">
-        <img src="images/images1.jpg" alt="kedu" />
-      </div>
-    </div>
+      </section>
 
-    <h3>Daha Küçük Başlık</h3>
-    <div class="main">
-      <p class="primary">Bu <em>önemli</em> yazı</p>
-      <!--There is also a similar element called strong which does bold intead of italic.-->
-      <p class="secondary">Bu daha az önemli yazı</p>
-      <p class="tertiary">Bu daha da az önemli yazı</p>
-      <a href="https://zeynepkalaca.github.io/">Askımın sitesi</a>
-    </div>
+      <section aria-labelledby="explore-title">
+        <h2 class="section-title" id="explore-title">Buralarda neler var?</h2>
+        <div class="tiles">
+          <a class="tile" href="proje.html" style="--tone: #e8743b">
+            <span class="tile-icon" aria-hidden="true">🧪</span>
+            <div>
+              <h3>Projeler</h3>
+              <p>Hesaplamalı biyofizik, Gromacs, Python ve yolda kullandığım araçlar.</p>
+            </div>
+          </a>
+          <a class="tile" href="ders.html" style="--tone: #3f8fd2">
+            <span class="tile-icon" aria-hidden="true">📚</span>
+            <div>
+              <h3>Akademik</h3>
+              <p>ODTÜ ders notlarım ve kendi kendime çalıştığım konular.</p>
+            </div>
+          </a>
+          <a class="tile" href="hobi.html" style="--tone: #4f9a6b">
+            <span class="tile-icon" aria-hidden="true">🛠️</span>
+            <div>
+              <h3>Hobi</h3>
+              <p>Bilgisayarlar, elektronik ve boş zamanlarımda kurcaladığım şeyler.</p>
+            </div>
+          </a>
+          <a class="tile" href="music.html" style="--tone: #d65b8a">
+            <span class="tile-icon" aria-hidden="true">🎵</span>
+            <div>
+              <h3>Müzik</h3>
+              <p>Müzikle ilgili köşem, yakında burada.</p>
+            </div>
+          </a>
+          <a class="tile" href="ivirzivir.html" style="--tone: #d9a21b">
+            <span class="tile-icon" aria-hidden="true">🧺</span>
+            <div>
+              <h3>Ivır Zıvır</h3>
+              <p>Her şeyden biraz. CV'm de burada.</p>
+            </div>
+          </a>
+          <a class="tile" href="Referans/" style="--tone: #8a63d2">
+            <span class="tile-icon" aria-hidden="true">📐</span>
+            <div>
+              <h3>Referans Tasarımlar</h3>
+              <p>Bu siteyi yaparken kullandığım tasarım şablonları.</p>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
 
-    <a href="proje.html" class="navigasyon"> Projeler </a>
-    <a href="ivirzivir.html" class="navigasyon"> Ivır Zıvır </a>
-    <a href="hobi.html" class="navigasyon">Hobi</a>
-    <a href="ders.html" class="navigasyon">Ders</a>
-    <a href="music.html" class="navigasyon"> Müzik</a>
-    <a href="Referans/" class="navigasyon">Referans Tasarımlar</a>
+    <footer class="footer">
+      <p>Uğradığın için teşekkürler 🧡 · © <span data-year>2026</span> Alptuğ Tan</p>
+    </footer>
   </body>
 </html>
