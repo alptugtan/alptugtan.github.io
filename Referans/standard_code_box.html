@@ -6,7 +6,11 @@
     <title>Alptuğ Tan | Kod Kutusu</title>
     <link rel="icon" type="image/jpeg" href="../images/spiral.jpg" />
     <link rel="stylesheet" href="../prism.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" />
     <link rel="stylesheet" href="../style.css" />
+    <script src="../site.js" defer></script>
   </head>
 
   <body>
@@ -56,27 +60,5 @@ print(response.status_code)</code></pre>
       </main>
     </div>
     <script src="../prism.js"></script>
-    <script>
-      document.querySelectorAll(".code-box").forEach((box) => {
-        const codeEl = box.querySelector("code");
-        if (!codeEl) return;
-
-        const btn = document.createElement("button");
-        btn.className = "copy-btn";
-        btn.textContent = "Copy";
-        box.appendChild(btn);
-
-        btn.addEventListener("click", () => {
-          navigator.clipboard.writeText(codeEl.textContent.trim()).then(() => {
-            btn.textContent = "Copied!";
-            btn.classList.add("copied");
-            setTimeout(() => {
-              btn.textContent = "Copy";
-              btn.classList.remove("copied");
-            }, 1500);
-          });
-        });
-      });
-    </script>
   </body>
 </html>
